@@ -1,0 +1,23 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Edit Task | Task Manager{% endblock %}
+
+{% block body %}
+<div class="row justify-content-center">
+    <div class="col-md-8 col-lg-6">
+        <div class="card shadow-sm border-0 rounded-4 mt-4">
+            <div class="card-body p-5">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <h1 class="h3 fw-bold mb-0 text-dark"><i class="bi bi-pencil-square text-primary me-2"></i>Edit Task</h1>
+                    {% if task.isCompleted %}
+                        <span class="badge bg-success rounded-pill px-3 py-2">Completed</span>
+                    {% else %}
+                        <span class="badge bg-warning text-dark rounded-pill px-3 py-2">Pending</span>
+                    {% endif %}
+                </div>
+                {{ include('task/_form.html.twig', {'button_label': 'Update Task'}) }}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

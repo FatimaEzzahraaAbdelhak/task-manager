@@ -1,0 +1,17 @@
+{{ form_start(form, {'attr': {'class': 'needs-validation', 'novalidate': 'novalidate'}}) }}
+    {{ form_row(form.title) }}
+    {{ form_row(form.description) }}
+    <div class="row">
+        <div class="col-md-6">
+            {{ form_row(form.priority) }}
+        </div>
+        <div class="col-md-6">
+            {{ form_row(form.deadline) }}
+        </div>
+    </div>
+    
+    <div class="d-flex justify-content-between mt-5 pt-3 border-top">
+        <a href="{{ path('app_task_index') }}" class="btn btn-light border shadow-sm px-4 rounded-pill">Cancel</a>
+        <button class="btn btn-primary shadow-sm px-5 rounded-pill fw-bold">{{ button_label|default('Save') }}</button>
+    </div>
+{{ form_end(form) }}

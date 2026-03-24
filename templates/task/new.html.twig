@@ -1,0 +1,16 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}New Task | Task Manager{% endblock %}
+
+{% block body %}
+<div class="row justify-content-center">
+    <div class="col-md-8 col-lg-6">
+        <div class="card shadow-sm border-0 rounded-4 mt-4">
+            <div class="card-body p-5">
+                <h1 class="h3 fw-bold mb-4 text-dark"><i class="bi bi-plus-circle text-primary me-2"></i>Create New Task</h1>
+                {{ include('task/_form.html.twig', {'button_label': 'Create Task'}) }}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
